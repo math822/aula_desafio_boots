@@ -1,0 +1,89 @@
+body {
+  font-family: 'Oswald', sans-serif;
+  background-color: black;
+  color: red;
+}
+
+header.navbar {
+  background: linear-gradient(90deg, #000 0%, #222 100%);
+  border-bottom: 2px solid red;
+}
+
+.navbar-brand {
+  font-size: 1.5rem;
+  font-weight: 600;
+  color: red !important;
+}
+
+.photo_profile {
+  width: 50px;
+  height: 50px;
+  border-radius: 50%;
+  border: 2px solid red;
+}
+
+.sidebar {
+  background-color: black;
+  min-height: 100vh;
+}
+
+.nav-link {
+  font-weight: 500;
+}
+
+.nav-link:hover {
+  background-color: red !important;
+  color: white !important;
+}
+
+.card {
+  background-color: black;
+  border: none;
+  color: white;
+}
+
+.product-card:hover {
+  transform: scale(1.02);
+  box-shadow: 0 0 15px red;
+  border: 1px solid red;
+}
+
+.card-title {
+  font-size: 1.1rem;
+  font-weight: 600;
+}
+
+.card-text {
+  font-size: 0.95rem;
+}
+
+.badge-promo {
+  position: absolute;
+  top: 10px;
+  left: 10px;
+  background: red;
+  color: white;
+  font-weight: bold;
+  padding: 0.35rem 0.6rem;
+  border-radius: 0.375rem;
+  font-size: 0.75rem;
+  z-index: 1;
+}
+
+#product-details-wrapper {
+  background-color: black;
+  color: white;
+}
+
+#product-details-wrapper .card-header {
+  background-color: #111;
+  border-bottom: 1px solid red;
+}
+
+#product-details-wrapper .btn-success {
+  background-color: red;
+  border: none;
+}
+
+#product-details-wrapper .btn-success:hover {
+  background-color: #cc0000; }

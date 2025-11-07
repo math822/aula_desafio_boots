@@ -1,0 +1,146 @@
+💻 Atividade Prática Final — Loja Virtual
+
+
+Agora que entendemos o layout e o comportamento do portfólio, cada aluno deve criar uma Loja Virtual Simples usando os mesmos conceitos.
+
+
+Objetivo
+Mostrar uma lista de produtos (cards gerados dinamicamente via JS).
+
+Quando clicar em um produto, mostrar os detalhes desse produto em um <iframe> ao lado/abaixo, como se fosse a “página do produto”.
+
+
+
+Requisitos obrigatórios
+Array de produtos no JavaScript (parecido com projects):
+
+Cada produto deve ter:
+
+id
+
+name
+
+price
+
+image
+
+description
+
+pageUrl (HTML com a página de detalhes do produto — você mesmo cria esse HTML dentro da pasta /produtos/)
+
+Renderização dinâmica dos cards:
+
+Criar uma função renderProducts() parecida com renderProjects() para popular a <div id="cards">.
+
+Cada card deve mostrar imagem, nome e preço.
+
+Cada card será um .col dentro do grid row do Bootstrap.
+
+Clique no produto abre detalhes no iframe:
+
+O clique deve chamar uma função openProduct(pageUrl).
+
+Essa função troca o src do iframe para pageUrl e faz scroll até o iframe.
+
+Botão de fechar:
+
+O botão #close-btn deve limpar o iframe e rolar de volta para a lista de produtos.
+
+Visual responsivo com Bootstrap:
+
+Usar row row-cols-1 row-cols-sm-2 row-cols-md-3 g-3 para mostrar os cards responsivamente.
+
+
+
+Estrutura sugerida de pastas
+loja/
+  index.html          <- página principal da loja
+  /style/
+    main.css
+  /js/
+    loja.js           <- script da loja
+  /produtos/
+    produto1.html
+    produto2.html
+    produto3.html
+Exemplo de array de produtos (loja.js)
+const products = [
+  {
+    id: 'p1',
+    name: 'Camiseta React',
+    price: 79.90,
+    image: './img/camiseta-react.jpg',
+    description: 'Camiseta 100% algodão com estampa React.',
+    pageUrl: './produtos/produto1.html'
+  },
+  {
+    id: 'p2',
+    name: 'Mouse Gamer RGB',
+    price: 129.00,
+    image: './img/mouse-gamer.jpg',
+    description: 'Mouse ergonômico com iluminação RGB.',
+    pageUrl: './produtos/produto2.html'
+  },
+  {
+    id: 'p3',
+    name: 'Teclado Mecânico',
+    price: 299.00,
+    image: './img/teclado-mecanico.jpg',
+    description: 'Switch azul, keycaps PBT.',
+    pageUrl: './produtos/produto3.html'
+  }
+];
+Funções JS obrigatórias na loja
+createProductCard(produto)
+
+Cria dinamicamente um card Bootstrap com:
+
+imagem
+
+nome
+
+preço
+
+Adiciona addEventListener('click', ...) para abrir o produto no iframe.
+
+renderProducts(lista)
+
+Limpa o container #cards.
+
+Para cada produto do array, cria o card e faz appendChild.
+
+openProduct(url)
+
+Troca o src do iframe para a página daquele produto (pageUrl).
+
+Faz scroll até o iframe usando scrollIntoView({ behavior: 'smooth' }).
+
+Listener do botão fechar #close-btn
+
+Limpa o iframe (iframe.src = '').
+
+Leva o usuário de volta para o topo da lista de produtos (ex: window.location.href = '#projetos' ou #produtos).
+
+
+
+Pontos extras (desafio avançado)
+Criar um filtro de produtos por categoria usando botões (Ex.: “Periféricos”, “Roupas”, “Acessórios”).
+
+Exibir o preço com toLocaleString('pt-BR', { style: 'currency', currency: 'BRL' }).
+
+Adicionar um badge de promoção (ex.: 10% OFF) num canto do card.
+
+Mostrar no card se o produto está “Em estoque” ou “Esgotado”.
+
+
+
+O que você vai avaliar dos alunos
+Organização de pastas.
+
+Uso correto do Bootstrap para layout responsivo (grid, classes utilitárias etc.).
+
+Capacidade de gerar conteúdo dinamicamente com JS usando arrays de objetos.
+
+Capacidade de pensar UX: clique no produto → ver detalhes.
+
+Clareza visual dos cards (imagem, nome, preço legível).
